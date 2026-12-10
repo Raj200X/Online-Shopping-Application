@@ -11,3 +11,8 @@ The primary objective of this project is to provide a unified, convenient, and r
 3. **Interactive Shopping Cart & Wishlist:** Easily add, update quantities, or remove items across different categories in a single unified cart, or save items to a wishlist for future purchases.
 4. **Seamless Checkout & Multiple Payment Options:** Streamlined checkout process supporting various payment methods including UPI, Credit/Debit Cards, Net Banking, and Cash on Delivery (COD).
 5. **Real-Time Order Tracking & Admin Dashboard:** End-to-end order status updates for customers alongside an administrative panel to manage inventory, update product listings, and process deliveries.
+
+## User Registration Module
+1. **Secured Login And SignUp**
+2. **Session Based Login**
+3. **RBAC(Role Based Access Control)**
